@@ -22,6 +22,9 @@ docker-compose down
 
 ### 本地运行
 
+
+
+
 ```bash
 # 方式1: npm启动
 cd frontend-lottery
